@@ -1,0 +1,96 @@
+state in react -> 
+suppose on click apple se banana ho jaaye
+react values ui ke uper tab hi update karega jab uska component re render hoga
+now what is re rebder 
+refresh ka option is the case here similar sa 
+react js apne app re rebnder kr deti h
+react variable ko kuvh nhi samjhta 
+for it u have to use state
+
+state is react ki internal part 
+
+variable -container where i can store any data / values
+state - container to store data same as variable - this is mutable and dynamic - we have to import it when we wnat to use it (using hooks)-> re render data automatically so that data can be visible on ui
+useState apne aap mein ik hook h
+confuseeeeeeeeeeeeeee
+hooks -> special feature for functional component(not in class componenet)  and let you use diff react features from your componenets 
+  - state,
+  - Life cycle methods
+  - Side eddects 
+if use is at start it is a hook
+
+
+
+
+
+
+
+// toogle or hide ans show 
+
+
+
+props
+when we have to pass data fom 1 component to anaother componenet (basically parametes) we use props
+like in functions  to pass a va;ue we pass thorough parameters
+<Fruits fruit1="Apple" fruit2="Banan" />
+
+default props
+user2 is made for deafult values i.e. if nothing is passes
+wrapper -> if we wantt to addcss and pass html(jsx)
+    children is a prop which wi;ll display all html passed work on output screen
+    
+
+
+
+
+
+
+get input feild values
+-make input feild
+-define state
+-get imput field value in state
+-display value
+-clear input filed value
+
+
+event on chnage a-> agar hm kuch type ketr krte vchahte h ki voh sath sath print bhi ho 
+basically to get an input field -> onchange ke uper ik state lekar aur usse update krke
+
+
+Controlled componenets
+- it is a form whose input field value is controlled by react's state
+- how it works?
+-- store input field value in state
+--use onchange handler with input field {it is used jin input type in App.jsx} (not on submit button)
+--value attribute attached with state ()eg in App.jsx line 96 value={name1}
+-benefits
+--single source of truth (ik input feild ki value is aatached to ik state value - changes in state will reflect in input feild)
+--validation and manipulation before submit 
+--dynamic updates values (ik state h voh ki input feoild ke sath combinedd h -- even if state is change kahi bahe se it will work {basically value skahi se bhi chanfge ho sakti h})
+
+
+
+HANDLE CHECKBOXES 
+-Make CHECKBOXES
+-define checkbox in state
+-get checkbox value in state
+-remove checkbox value in state
+
+event.target.checked -> givves true if checked box is filled else gives false
+if asked array mein values ko nikaloge kese and add kese karoge 
+ythen this is the answer
+
+
+
+HANDLE RADIO AND DROPDOWN 
+-make radio buttons
+-geyt rafio burtton values in useState
+-default selection of radio button'
+-make DROPDOWN
+-get dropdown value in state
+-default selection in dropdown
+
+NOTE ** -> in form if name="xyz" if this is same for some attributes then u can choose jsut 1 out of them like in gender 
+
+
+ Array -> collection of data 

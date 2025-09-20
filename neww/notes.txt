@@ -1,0 +1,74 @@
+// dependencies are tgose librarlries on which our project runs
+// dev dep are that by which we are able to do developmnet
+// packange jsoon has no exacyt veriosn 
+
+// no changes are made in pavkage lock json--- here exact versions -- heirarachy of every dep and dev-dep in pavkg json is visible here
+
+// IN SHORT
+// pckg contains ddetails of project
+// pkg lock contains nested detils 
+
+
+
+
+// If i want to chamge port or any directory   vite config file is for that
+// eslint.config -> standardize js  -.> it basically tells komnsi version can be used -> and also be can assign rules here and error will comes sccording to rules during time of build
+
+
+
+// gitignore -> here files which we want not to be pushed on got are written here
+
+
+
+// main.jsx -> react/js entry point
+//index.hyml ->projject/ broser entry point
+//  it will load main.jsx  -> it will add all raect work done in maim=n.jsx to root div made in index.tml
+
+
+
+// public -> no farak agar kisssi ko dikh gyi
+// src/assests -> dont want it to be displaued publically
+
+
+// node modules -> all libraries being used in projevt are avaailable here  -> it is very haevy
+// node modules are put in gitignore because file is very heavy so a person picking cide from github can just use npm install to install node modules
+
+
+
+components -> ui/ux ke chote se part ko baiscally  -> everything is componenet in raect when buidling UI
+a component can has various componenets inside it
+Component always start from capital letter
+
+diff b.w component and function
+function -> only js code nad small letters
+component -> html (jsx) can be used and 1st letter is capital
+
+
+jsx -> syntax extension for js that lets us write html -like markup inside js file
+jsx full form -> java script xml -> this is not correct acc to officail documenttion
+
+
+why while calling a function 
+it runs immediately before clcicking on button
+because here we don't have to call a function rather we have to declre a function
+
+
+
+
+
+
+
+
+
+
+
+
+computer terminal
+// node -v
+// npm -v
+// npm create vite
+// npm install 
+
+file terminal
+//Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+// npm run dev
